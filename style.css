@@ -1,0 +1,17 @@
+.card{
+    display: flex;
+    flex-direction: column;
+    border:1px solid black;
+    padding: 2px 5px;
+    text-align: center;
+    gap:2px;
+}
+
+.add-cart{
+    padding: 8px;
+    cursor: pointer;
+}
+
+.highlight{
+    background-color: rgb(17, 197, 92);
+}
