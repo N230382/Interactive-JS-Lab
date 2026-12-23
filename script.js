@@ -20,7 +20,7 @@ function showVariables(){
         "<br>Price: Rs."+ price +
         "<br>Total: Rs."+ total;
 }
-document.getElementById("variable-scope").addEventListener("click",showVariables);
+document.getElementById("variableButton").addEventListener("click",showVariables);
 
 
 // 2.Functions
@@ -71,13 +71,13 @@ function iife_fun(){
        document.getElementById("functionResult").innerHTML=
        "IIFE function executed successfully";
     })();
-}
+} 
 document.getElementById("IIFEButton").addEventListener("click",iife_fun);
 
 
 const buttons=document.querySelectorAll(".add-cart");
-    buttons.forEach(function(button){
-        button.addEventListener("click", function(){
+buttons.forEach(function(button){
+    button.addEventListener("click", function(){
         console.log("item added to cart");
     });
 
@@ -105,5 +105,55 @@ const buttons=document.querySelectorAll(".add-cart");
         button.style.backgroundColor = "lightgreen";
     });
 
+    button.addEventListener("mousemove", function(event){
+        console.log("X: "+ event.clientX);
+        console.log("Y: "+ event.clientY);
+    });
+});
 
+// Select keyboard input
+const keyboardInput= document.getElementById("keyboardInput");
+
+keyboardInput.addEventListener("keydown", function(event){
+    document.getElementById("keyResult").innerHTML=
+    "Key Pressed: "+event.key;
+});
+
+keyboardInput.addEventListener("keyup",function(event){
+    console.log("Key Released: "+event.key);
+});
+
+// Form Events
+
+const orderform = document.getElementById("orderForm");
+const customerName = document.getElementById("customerName");
+const foodSelect = document.getElementById("foodSelect");
+
+// Focus Event
+customerName.addEventListener("focus", function() {
+    console.log("Name field selected");
+});
+
+// Blur Event
+customerName.addEventListener("blur", function() {
+    console.log("Name field lost focus");
+});
+
+// Input Event
+customerName.addEventListener("input", function() {
+    console.log("Customer Name: " + customerName.value);
+});
+
+// Change Event
+foodSelect.addEventListener("change", function() {
+    console.log("Selected food: " + foodSelect.value);
+});
+
+// Submit Event
+orderform.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("formResult").innerHTML =
+        "Hello " + customerName.value +
+        "! Your selected food is " + foodSelect.value;
 });

@@ -15,17 +15,17 @@
         <nav>
             <a href="#home">Home</a>
             <a href="#variable-scope">Variable-Scope</a>
-            <a href="Functions">Functions</a>
-            <a href="Events">Events</a>
-            <a href="Event-Triggers">Event-Triggers</a>
-            <a href="Popup-Boxes">Popup-Boxes</a>
-            <a href="FoodMenu-ShoppingCart">Food Menu-Shopping Cart</a>
+            <a href="#Functions">Functions</a>
+            <a href="#Events">Events</a>
+            <a href="#Event-Triggers">Event-Triggers</a>
+            <a href="#Popup-Boxes">Popup-Boxes</a>
+            <a href="#FoodMenu-ShoppingCart">Food Menu-Shopping Cart</a>
         </nav>
 
         <section id="variable-scope">
             <h2>JavaScript Variables</h2>
             <div class="variables">
-                <button>Explore Variables</button>
+                <button id="variableButton">Explore Variables</button>
                 <p id="var-result"></p>
             </div>
         </section>
@@ -41,6 +41,8 @@
         </section>
 
         <section id="Events">
+            <h2>JavaScript Events</h2>
+            <h3>Mouse Events</h3>
              <div class="card">
                 <b>Biryani</b>
                 <button class="add-cart">Add to Cart</button>
@@ -55,6 +57,38 @@
                 <b>Masala Dosa</b>
                 <button class="add-cart">Add to Cart</button>
             </div>
+            <div class="card">
+                <b>Chicken Noodles</b>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+            <div class="card">
+                <b>Chicken Fried Rice</b>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <!--Keyboard Events-->
+            <h3>Keyboard Events</h3>
+            <input type="text" id="keyboardInput" placeholder="Type Something here">
+            <p id="keyResult"></p>
+
+            <!-- Form Events -->
+             <h3>Form Events</h3>
+             <form id="orderForm">
+                <label>Customer Name:</label>
+                <input type="text" id="customerName" placeholder="Enter Your Name">
+
+                <label> Select Food:</label>
+                <select id="foodSelect">
+                    <option value="">Select Food</option>
+                    <option value="Biryani">Biryani</option>
+                    <option value="Pani-puri">Pani-puri</option>
+                    <option value="Masala-Dosa">Masala Dosa</option>
+                    <option value="Chicken-Noodles">Chicken-Noodles</option>
+                    <option value="Chicken-FriedRice">Chicken Fried Rice</option>
+                </select>
+             </form>
+
+             <p id="formResult"></p>
         </section>
     </body>
 </html>
