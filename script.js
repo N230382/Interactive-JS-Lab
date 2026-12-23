@@ -124,6 +124,7 @@ keyboardInput.addEventListener("keyup",function(event){
 });
 
 // Form Events
+console.log("Starting Form Events");
 
 const orderform = document.getElementById("orderForm");
 const customerName = document.getElementById("customerName");
@@ -151,9 +152,37 @@ foodSelect.addEventListener("change", function() {
 
 // Submit Event
 orderform.addEventListener("submit", function(event) {
+
     event.preventDefault();
 
+    console.log("Submit event triggered");
+
+    const name = customerName.value;
+    const food = foodSelect.value;
+
     document.getElementById("formResult").innerHTML =
-        "Hello " + customerName.value +
-        "! Your selected food is " + foodSelect.value;
+        "Hello " + name + "! Your selected food is " + food;
+
+});
+
+// Window and Document events
+// 1.DOMContentLoaded
+document.addEventListener("DOMContentLoaded", function(){
+    console.log("HTML document loaded successfully");
+});
+
+// 2. load
+window.addEventListener("load", function(){
+    console.log("Complete webpage loaded");
+});
+
+// 3. Resize
+window.addEventListener("resize", function(){
+    console.log("Window Width: " + window.innerWidth);
+    console.log("Window Height: " + window.innerHeight);
+});
+
+// 4. Scroll
+window.addEventListener("scroll", function() {
+    console.log("Page is scrolling");
 });
