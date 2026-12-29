@@ -12,7 +12,7 @@
     <script src="https://unpkg.com/typewriter-effect@2.21.0/dist/core.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
 
     <!-- Your JavaScript -->
@@ -23,10 +23,24 @@
 <body>
 
     <!-- HEADER -->
+    <!-- HEADER -->
+    <!-- HEADER -->
     <header>
-        <h1>Food Plazaa</h1>
+        <svg viewBox="0 0 600 130" style="max-width: 600px; width: 100%; overflow: visible; color:goldenrod">
+            <defs>
+                <!-- Symmetric wave centered at x=300 -->
+                <path id="headerWave" d="M 40 75 Q 170 25, 300 75 T 560 75" fill="none" />
+            </defs>
+            <text font-size="44" font-weight="700" fill="currentColor">
+                <textPath id="curveText" href="#headerWave" startOffset="50%" text-anchor="middle">
+                    Food Plazaa
+                </textPath>
+            </text>
+        </svg>
         <p>Tap, order and enjoy your favourite food!</p>
     </header>
+
+
 
     <!-- NAVIGATION -->
     <nav>
@@ -660,6 +674,7 @@
             <div class="food-container">
 
                 <div class="food-card tilt-card">
+                    <img class="food-art" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48c3R5bGU+LmZ7YW5pbWF0aW9uOmYgMi42cyBlYXNlLWluLW91dCBpbmZpbml0ZX0uc3thbmltYXRpb246cyAycyBlYXNlLWluLW91dCBpbmZpbml0ZX1Aa2V5ZnJhbWVzIGZ7NTAle3RyYW5zZm9ybTp0cmFuc2xhdGVZKC04cHgpfX1Aa2V5ZnJhbWVzIHN7MCUsMTAwJXtvcGFjaXR5Oi4xNTt0cmFuc2Zvcm06dHJhbnNsYXRlWSg2cHgpfTUwJXtvcGFjaXR5Oi45O3RyYW5zZm9ybTp0cmFuc2xhdGVZKC02cHgpfX1AbWVkaWEocHJlZmVycy1yZWR1Y2VkLW1vdGlvbjpyZWR1Y2Upey5mLC5ze2FuaW1hdGlvbjpub25lfX08L3N0eWxlPjxnIGNsYXNzPSJzIiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWI4YTYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNzUgNjJxLTEyLTE0IDAtMjYiLz48cGF0aCBkPSJNMTAwIDU2cS0xMi0xNCAwLTI4Ii8+PHBhdGggZD0iTTEyNSA2MnEtMTItMTQgMC0yNiIvPjwvZz48ZyBjbGFzcz0iZiI+PHBhdGggZD0iTTM4IDExMnE2Mi03OCAxMjQgMHoiIGZpbGw9IiNmZmUwOGEiLz48Y2lyY2xlIGN4PSI3MCIgY3k9Ijk1IiByPSI2IiBmaWxsPSIjMmY5ZTYyIi8+PGNpcmNsZSBjeD0iMTA1IiBjeT0iNzgiIHI9IjYiIGZpbGw9IiMyZjllNjIiLz48Y2lyY2xlIGN4PSIxMzUiIGN5PSI5OCIgcj0iNiIgZmlsbD0iIzJmOWU2MiIvPjxjaXJjbGUgY3g9IjkyIiBjeT0iMTAwIiByPSI2IiBmaWxsPSIjZjI2YTJlIi8+PGNpcmNsZSBjeD0iMTIyIiBjeT0iOTAiIHI9IjYiIGZpbGw9IiNmMjZhMmUiLz48cGF0aCBkPSJNMjggMTEwaDE0NHEtNiA2Mi03MiA2MnQtNzItNjJ6IiBmaWxsPSIjZTQ1NzJlIi8+PHBhdGggZD0iTTM4IDEzMGgxMjQiIHN0cm9rZT0iI2ZmZjdlOCIgc3Ryb2tlLXdpZHRoPSI2Ii8+PC9nPjwvc3ZnPg==" alt="Veg Fried Rice">
                     <h3>Veg Fried Rice</h3>
                     <p>Price: ₹80</p>
                     <button class="add-food"
@@ -670,6 +685,7 @@
                 </div>
 
                 <div class="food-card tilt-card">
+                    <img class="food-art" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48c3R5bGU+LmZ7YW5pbWF0aW9uOmYgMi42cyBlYXNlLWluLW91dCBpbmZpbml0ZX0uc3thbmltYXRpb246cyAycyBlYXNlLWluLW91dCBpbmZpbml0ZX1Aa2V5ZnJhbWVzIGZ7NTAle3RyYW5zZm9ybTp0cmFuc2xhdGVZKC04cHgpfX1Aa2V5ZnJhbWVzIHN7MCUsMTAwJXtvcGFjaXR5Oi4xNTt0cmFuc2Zvcm06dHJhbnNsYXRlWSg2cHgpfTUwJXtvcGFjaXR5Oi45O3RyYW5zZm9ybTp0cmFuc2xhdGVZKC02cHgpfX1AbWVkaWEocHJlZmVycy1yZWR1Y2VkLW1vdGlvbjpyZWR1Y2Upey5mLC5ze2FuaW1hdGlvbjpub25lfX08L3N0eWxlPjxnIGNsYXNzPSJzIiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWI4YTYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNzUgNjJxLTEyLTE0IDAtMjYiLz48cGF0aCBkPSJNMTAwIDU2cS0xMi0xNCAwLTI4Ii8+PHBhdGggZD0iTTEyNSA2MnEtMTItMTQgMC0yNiIvPjwvZz48ZyBjbGFzcz0iZiI+PHBhdGggZD0iTTM4IDExMnE2Mi03OCAxMjQgMHoiIGZpbGw9IiNmZmI2MjciLz48cGF0aCBkPSJNODAgOThxMTAtMzAgMzgtMjB0NCAyOHEtMjAgMTAtNDItOHoiIGZpbGw9IiNhODRiMjMiLz48cGF0aCBkPSJNMTE4IDgwbDIyLTE4IiBzdHJva2U9IiNmZmY3ZTgiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNjUiIGN5PSIxMDAiIHI9IjYiIGZpbGw9IiMyZjllNjIiLz48Y2lyY2xlIGN4PSIxNDIiIGN5PSIxMDAiIHI9IjYiIGZpbGw9IiMyZjllNjIiLz48cGF0aCBkPSJNMjggMTEwaDE0NHEtNiA2Mi03MiA2MnQtNzItNjJ6IiBmaWxsPSIjZTQ1NzJlIi8+PHBhdGggZD0iTTM4IDEzMGgxMjQiIHN0cm9rZT0iI2ZmZjdlOCIgc3Ryb2tlLXdpZHRoPSI2Ii8+PC9nPjwvc3ZnPg==" alt="Chicken Biryani">
                     <h3>Chicken Biryani</h3>
                     <p>Price: ₹150</p>
                     <button class="add-food"
@@ -680,6 +696,7 @@
                 </div>
 
                 <div class="food-card tilt-card">
+                    <img class="food-art" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48c3R5bGU+LmZ7YW5pbWF0aW9uOmYgMi42cyBlYXNlLWluLW91dCBpbmZpbml0ZX0uc3thbmltYXRpb246cyAycyBlYXNlLWluLW91dCBpbmZpbml0ZX1Aa2V5ZnJhbWVzIGZ7NTAle3RyYW5zZm9ybTp0cmFuc2xhdGVZKC04cHgpfX1Aa2V5ZnJhbWVzIHN7MCUsMTAwJXtvcGFjaXR5Oi4xNTt0cmFuc2Zvcm06dHJhbnNsYXRlWSg2cHgpfTUwJXtvcGFjaXR5Oi45O3RyYW5zZm9ybTp0cmFuc2xhdGVZKC02cHgpfX1AbWVkaWEocHJlZmVycy1yZWR1Y2VkLW1vdGlvbjpyZWR1Y2Upey5mLC5ze2FuaW1hdGlvbjpub25lfX08L3N0eWxlPjxnIGNsYXNzPSJzIiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWI4YTYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNzUgNjJxLTEyLTE0IDAtMjYiLz48cGF0aCBkPSJNMTAwIDU2cS0xMi0xNCAwLTI4Ii8+PHBhdGggZD0iTTEyNSA2MnEtMTItMTQgMC0yNiIvPjwvZz48ZyBjbGFzcz0iZiI+PGVsbGlwc2UgY3g9IjEwMCIgY3k9IjE1MCIgcng9Ijg2IiByeT0iMjIiIGZpbGw9IiMyZjllNjIiLz48cGF0aCBkPSJNMjYgMTQwTDE1MCA3OHEzNCA4IDI2IDQ0eiIgZmlsbD0iI2U5YTEzYiIgc3Ryb2tlPSIjYjg2YjFkIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48ZWxsaXBzZSBjeD0iNjIiIGN5PSIxNTYiIHJ4PSIyMCIgcnk9IjkiIGZpbGw9IiNmZmY3ZTgiLz48ZWxsaXBzZSBjeD0iMTQ1IiBjeT0iMTUwIiByeD0iMjAiIHJ5PSI5IiBmaWxsPSIjZTQ1NzJlIi8+PC9nPjwvc3ZnPg==" alt="Masala Dosa">
                     <h3>Masala Dosa</h3>
                     <p>Price: ₹60</p>
                     <button class="add-food"
@@ -690,6 +707,7 @@
                 </div>
 
                 <div class="food-card tilt-card">
+                    <img class="food-art" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48c3R5bGU+LmZ7YW5pbWF0aW9uOmYgMi42cyBlYXNlLWluLW91dCBpbmZpbml0ZX0uc3thbmltYXRpb246cyAycyBlYXNlLWluLW91dCBpbmZpbml0ZX1Aa2V5ZnJhbWVzIGZ7NTAle3RyYW5zZm9ybTp0cmFuc2xhdGVZKC04cHgpfX1Aa2V5ZnJhbWVzIHN7MCUsMTAwJXtvcGFjaXR5Oi4xNTt0cmFuc2Zvcm06dHJhbnNsYXRlWSg2cHgpfTUwJXtvcGFjaXR5Oi45O3RyYW5zZm9ybTp0cmFuc2xhdGVZKC02cHgpfX1AbWVkaWEocHJlZmVycy1yZWR1Y2VkLW1vdGlvbjpyZWR1Y2Upey5mLC5ze2FuaW1hdGlvbjpub25lfX08L3N0eWxlPjxnIGNsYXNzPSJmIj48cGF0aCBkPSJNMzAgODBMMTAwIDM1bDcwIDQ1eiIgZmlsbD0iI2YyYzU3YyIgc3Ryb2tlPSIjYjg2YjFkIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjggOTJxMTggMTggMzYgMHQzNiAwIDM2IDAgMzYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmY5ZTYyIiBzdHJva2Utd2lkdGg9IjE2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSIzNCIgeT0iMTAyIiB3aWR0aD0iMTMyIiBoZWlnaHQ9IjE0IiByeD0iNyIgZmlsbD0iI2U0NTcyZSIvPjxwYXRoIGQ9Ik0zNCAxMjBoMTMybC0zMCAyMi0xNC0yMnoiIGZpbGw9IiNmZmI2MjciLz48cmVjdCB4PSIzMCIgeT0iMTI2IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjI4IiByeD0iMTIiIGZpbGw9IiNmMmM1N2MiIHN0cm9rZT0iI2I4NmIxZCIgc3Ryb2tlLXdpZHRoPSI2Ii8+PC9nPjwvc3ZnPg==" alt="Sandwich">
                     <h3>Sandwich</h3>
                     <p>Price: ₹50</p>
                     <button class="add-food"
@@ -700,6 +718,7 @@
                 </div>
 
                 <div class="food-card tilt-card">
+                    <img class="food-art" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48c3R5bGU+LmZ7YW5pbWF0aW9uOmYgMi42cyBlYXNlLWluLW91dCBpbmZpbml0ZX0uc3thbmltYXRpb246cyAycyBlYXNlLWluLW91dCBpbmZpbml0ZX1Aa2V5ZnJhbWVzIGZ7NTAle3RyYW5zZm9ybTp0cmFuc2xhdGVZKC04cHgpfX1Aa2V5ZnJhbWVzIHN7MCUsMTAwJXtvcGFjaXR5Oi4xNTt0cmFuc2Zvcm06dHJhbnNsYXRlWSg2cHgpfTUwJXtvcGFjaXR5Oi45O3RyYW5zZm9ybTp0cmFuc2xhdGVZKC02cHgpfX1AbWVkaWEocHJlZmVycy1yZWR1Y2VkLW1vdGlvbjpyZWR1Y2Upey5mLC5ze2FuaW1hdGlvbjpub25lfX08L3N0eWxlPjxnIGNsYXNzPSJmIj48cGF0aCBkPSJNMTA4IDcwbDI2LTUyIiBzdHJva2U9IiMyZjllNjIiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTU1IDYwaDkwbC0xMiAxMTJxLTIgMTAtMTIgMTBINzlxLTEwIDAtMTItMTB6IiBmaWxsPSIjZmZmN2U4IiBzdHJva2U9IiNjOWI4YTYiIHN0cm9rZS13aWR0aD0iNSIvPjxwYXRoIGQ9Ik02MiA4NWg3NmwtOSA4NXEtMSA2LTggNkg3OXEtNyAwLTgtNnoiIGZpbGw9IiNmZjlmMWMiLz48Y2lyY2xlIGN4PSIxNDgiIGN5PSI2NCIgcj0iMjYiIGZpbGw9IiNmZmI2MjciIHN0cm9rZT0iI2YyNmEyZSIgc3Ryb2tlLXdpZHRoPSI2Ii8+PHBhdGggZD0iTTE0OCA0MHY0OE0xMjQgNjRoNDgiIHN0cm9rZT0iI2ZmZjdlOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iODUiIGN5PSIxMTAiIHI9IjYiIGZpbGw9IiNmZmQyN2EiLz48Y2lyY2xlIGN4PSIxMTAiIGN5PSIxNDAiIHI9IjYiIGZpbGw9IiNmZmQyN2EiLz48Y2lyY2xlIGN4PSI5NSIgY3k9IjE1OCIgcj0iNiIgZmlsbD0iI2ZmZDI3YSIvPjwvZz48L3N2Zz4=" alt="Fresh Juice">
                     <h3>Fresh Juice</h3>
                     <p>Price: ₹40</p>
                     <button class="add-food"

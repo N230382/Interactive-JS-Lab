@@ -873,16 +873,28 @@ if (typeof VanillaTilt !== "undefined") {
 
 // GSAP
 if (typeof gsap !== "undefined") {
-
-    gsap.to("h1", {
-        x: 100,
-        duration: 2,
+    gsap.to("#headerWave", {
+        attr: { d: "M 40 75 Q 170 125, 300 75 T 560 75" },
+        duration: 1.8,
         repeat: -1,
         yoyo: true,
-        ease: "power1.inOut"
+        ease: "sine.inOut"
     });
-
+     gsap.fromTo("#curveText",
+        { attr: { startOffset: "40%" } },
+        {
+            attr: { startOffset: "60%" },
+            duration: 2.2,
+            repeat: -1,
+            yoyo: true,
+            ease: "sine.inOut"
+        }
+    );
 }
+
+
+
+
 
 
 const successContainer = document.getElementById("lottie-success");
@@ -912,3 +924,4 @@ if (typeof lottie !== "undefined" && successContainer) {
 } else {
     console.error("Lottie library or animation container not found!");
 }
+

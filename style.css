@@ -240,6 +240,8 @@ select:focus {
     padding: 25px 18px;
     text-align: center;
     transition: 0.3s;
+    flex: 1 1 260px; 
+    max-width: 360px;
 }
 
 .food-card:hover {
@@ -995,4 +997,13 @@ footer p {
     width: 100%;
     max-width: 220px;
     margin: 20px auto 0;
+}
+
+.hero-food img { 
+    width: 115px; 
+    height: 115px; 
+    padding: 10px; 
+    background: #fff7e8; 
+    border-radius: 50%; 
+    animation: float 3s ease-in-out infinite; 
 }
