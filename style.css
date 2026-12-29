@@ -988,3 +988,11 @@ footer p {
 .result {
     border-left: none !important;
 }
+
+/* ORDER SUCCESS ANIMATION */
+.lottie-success {
+    display: none;
+    width: 100%;
+    max-width: 220px;
+    margin: 20px auto 0;
+}

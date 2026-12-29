@@ -696,25 +696,6 @@ document.getElementById("placeOrder").addEventListener("click", function() {
         document.getElementById("billResult").innerHTML = bill;
 
 
-        // Play Lottie Success Animation
-        if (successAnimation && (lottieReady || successAnimation.isLoaded)) {
-            successContainer.style.display = "block";
-
-            successAnimation.goToAndStop(0, true);
-            successAnimation.play();
-
-            successContainer.scrollIntoView({
-                behavior: "smooth",
-                block: "center"
-            });
-        } else {
-            console.log("Animation status:", {
-                animationExists: !!successAnimation,
-                isLoaded: successAnimation?.isLoaded,
-                lottieReady: lottieReady
-            });
-        }
-
         // Clear Cart After Successful Order
         cart = [];
 
@@ -893,7 +874,7 @@ if (typeof lottie !== "undefined" && successContainer) {
         renderer: "svg",
         loop: false,
         autoplay: false,
-        path: "./success.json"
+        animationData: successData
     });
 
     successAnimation.addEventListener("DOMLoaded", function () {
@@ -902,7 +883,7 @@ if (typeof lottie !== "undefined" && successContainer) {
     });
 
     successAnimation.addEventListener("data_failed", function () {
-        console.error("Failed to load success.json");
+        console.error("Failed to load the success animation");
     });
 
 } else {
