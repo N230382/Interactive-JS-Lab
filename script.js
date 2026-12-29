@@ -777,7 +777,7 @@ if (typeof particlesJS !== "undefined" &&
 
         particles: {
             number: {
-                value: 60,
+                value: 80, // Balanced between 60 (light) and 110 (heavy)
                 density: {
                     enable: true,
                     value_area: 800
@@ -785,7 +785,7 @@ if (typeof particlesJS !== "undefined" &&
             },
 
             color: {
-                value: "#0b3b27"
+                value: ["#0b3b27", "#B85C42"]
             },
 
             shape: {
@@ -793,12 +793,12 @@ if (typeof particlesJS !== "undefined" &&
             },
 
             opacity: {
-                value: 0.5,
+                value: 0.68, // Visible without overpowering text
                 random: true
             },
 
             size: {
-                value: 4,
+                value: 4.5,
                 random: true
             },
 
@@ -806,13 +806,13 @@ if (typeof particlesJS !== "undefined" &&
                 enable: true,
                 distance: 150,
                 color: "#B85C42",
-                opacity: 0.3,
-                width: 1
+                opacity: 0.45, // Clean, subtle web lines
+                width: 1.2
             },
 
             move: {
                 enable: true,
-                speed: 2,
+                speed: 2.3,
                 direction: "none",
                 random: false,
                 straight: false,
@@ -852,6 +852,7 @@ if (typeof particlesJS !== "undefined" &&
     });
 
 }
+
 
 
 // Vanilla Tilt.js
