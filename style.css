@@ -988,3 +988,10 @@ footer p {
 .result {
     border-left: none !important;
 }
+
+.lottie-success {
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    display: none;
+}
