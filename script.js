@@ -414,7 +414,7 @@ customButton.addEventListener("click", function() {
 
 // Alert Box
 document.getElementById("alertButton").addEventListener("click", function() {
-    alert("Welcome to Campus Canteen!");
+    alert("Welcome to Food Plazaa!");
 });
 
 
@@ -447,7 +447,7 @@ document.getElementById("promptButton").addEventListener("click", function() {
             "Please enter a valid name.";
     } else {
         document.getElementById("promptResult").innerHTML =
-            "Welcome to Campus Canteen, " + name + "!";
+            "Welcome to Food Plazaa, " + name + "!";
     }
 
 });
@@ -529,6 +529,10 @@ foodButtons.forEach(function(button) {
         }
 
         displayCart();
+
+        // Hide the previous order's bill and animation
+        document.getElementById("billResult").innerHTML = "";
+        successContainer.style.display = "none";
 
     });
 
@@ -659,7 +663,7 @@ document.getElementById("placeOrder").addEventListener("click", function() {
 
         // Generate Final Bill
         let bill = `
-            <h2>Campus Canteen - Final Bill</h2>
+            <h2>Food Plazaa - Final Bill</h2>
 
             <p>Customer Name: ${customerName}</p>
 
@@ -696,6 +700,25 @@ document.getElementById("placeOrder").addEventListener("click", function() {
         document.getElementById("billResult").innerHTML = bill;
 
 
+        // Play Lottie Success Animation
+        if (successAnimation && (lottieReady || successAnimation.isLoaded)) {
+            successContainer.style.display = "block";
+
+            successAnimation.goToAndStop(0, true);
+            successAnimation.play();
+
+            successContainer.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        } else {
+            console.log("Animation status:", {
+                animationExists: !!successAnimation,
+                isLoaded: successAnimation?.isLoaded,
+                lottieReady: lottieReady
+            });
+        }
+
         // Clear Cart After Successful Order
         cart = [];
 
@@ -728,7 +751,7 @@ if (typeof Typewriter !== "undefined" && typewriterElement) {
     });
 
     typewriter
-        .typeString("Welcome to RGUKT Canteen!")
+        .typeString("Welcome to Food Plazaa!")
         .pauseFor(2000)
         .deleteAll()
         .typeString("Order Your Favourite Food!")
